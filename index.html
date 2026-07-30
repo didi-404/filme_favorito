@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page temática do filme O Rei Leão, criada para fins educacionais.">
+    <title>O Rei Leão | Landing Page</title>
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="header" id="inicio">
+        <div class="header__container container">
+            <a class="header__brand" href="#inicio" aria-label="O Rei Leão - página inicial">
+                <span class="header__brand-mark" aria-hidden="true">♔</span>
+                <span class="header__brand-text">O Rei Leão</span>
+            </a>
+
+            <button class="header__menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="header__nav" id="menu-principal" aria-label="Navegação principal">
+                <a class="header__link" href="#historia">História</a>
+                <a class="header__link" href="#jornada">Jornada</a>
+                <a class="header__link" href="#personagens">Personagens</a>
+                <a class="button button--small" href="#legado">Explorar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__overlay"></div>
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <p class="eyebrow">Uma história sobre coragem, identidade e legado</p>
+                    <h1 class="hero__title" id="hero-title">Todo reino começa com um primeiro passo.</h1>
+                    <p class="hero__text">
+                        Acompanhe Simba em uma jornada de perda, amizade e descoberta até encontrar a força necessária para ocupar o seu lugar no ciclo da vida.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="button" href="#historia">Conheça a história</a>
+                        <a class="button button--ghost" href="#personagens">Ver personagens</a>
+                    </div>
+                    <ul class="hero__facts" aria-label="Informações da experiência">
+                        <li><strong>Coragem</strong><span>para seguir</span></li>
+                        <li><strong>Amizade</strong><span>para recomeçar</span></li>
+                        <li><strong>Legado</strong><span>para retornar</span></li>
+                    </ul>
+                </div>
+            </div>
+            <a class="hero__scroll" href="#historia" aria-label="Rolar para a próxima seção">
+                <span>Descubra</span>
+                <span class="hero__scroll-line"></span>
+            </a>
+        </section>
+
+        <section class="story section" id="historia" aria-labelledby="story-title">
+            <div class="story__container container">
+                <div class="story__visual" role="img" aria-label="Filhote de leão em um cenário escuro"></div>
+                <div class="story__content">
+                    <p class="eyebrow">O ciclo da vida</p>
+                    <h2 class="section__title" id="story-title">Uma história que atravessa gerações</h2>
+                    <p class="story__lead">
+                        Simba cresce acreditando que um dia assumirá o reino de seu pai. Depois de uma tragédia, ele precisa deixar para trás tudo o que conhece e aprender a viver longe de casa.
+                    </p>
+                    <p>
+                        Entre novos amigos e antigas lembranças, o jovem leão descobre que amadurecer não significa esquecer o passado, mas encontrar coragem para enfrentá-lo.
+                    </p>
+                    <div class="story__quote">
+                        <span aria-hidden="true">“</span>
+                        <blockquote>O passado pode doer, mas é possível aprender com ele.</blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="journey section section--dark" id="jornada" aria-labelledby="journey-title">
+            <div class="container">
+                <div class="section__heading">
+                    <p class="eyebrow">A jornada do herói</p>
+                    <h2 class="section__title" id="journey-title">Três momentos. Um verdadeiro rei.</h2>
+                    <p class="section__intro">A trajetória de Simba é marcada por mudanças que transformam medo em propósito.</p>
+                </div>
+
+                <div class="journey__grid">
+                    <article class="journey-card">
+                        <span class="journey-card__number">01</span>
+                        <div class="journey-card__icon" aria-hidden="true">☀</div>
+                        <h3 class="journey-card__title">Origem</h3>
+                        <p>Na Pedra do Reino, Simba conhece sua história e o significado de pertencer a algo maior.</p>
+                    </article>
+
+                    <article class="journey-card journey-card--featured">
+                        <span class="journey-card__number">02</span>
+                        <div class="journey-card__icon" aria-hidden="true">◐</div>
+                        <h3 class="journey-card__title">Exílio</h3>
+                        <p>Longe de casa, ele encontra amizade, leveza e uma nova maneira de olhar para a vida.</p>
+                    </article>
+
+                    <article class="journey-card">
+                        <span class="journey-card__number">03</span>
+                        <div class="journey-card__icon" aria-hidden="true">♔</div>
+                        <h3 class="journey-card__title">Retorno</h3>
+                        <p>Ao aceitar quem é, Simba retorna para enfrentar o passado e restaurar o equilíbrio do reino.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="characters section" id="personagens" aria-labelledby="characters-title">
+            <div class="container">
+                <div class="section__heading section__heading--center">
+                    <p class="eyebrow">Vozes do reino</p>
+                    <h2 class="section__title" id="characters-title">Personagens que moldam a jornada</h2>
+                </div>
+
+                <div class="characters__grid">
+                    <article class="character-card character-card--simba">
+                        <div class="character-card__symbol" aria-hidden="true">S</div>
+                        <div>
+                            <p class="character-card__role">O herdeiro</p>
+                            <h3 class="character-card__name">Simba</h3>
+                            <p>Curioso, impulsivo e destinado a descobrir que responsabilidade e coragem caminham juntas.</p>
+                        </div>
+                    </article>
+
+                    <article class="character-card character-card--nala">
+                        <div class="character-card__symbol" aria-hidden="true">N</div>
+                        <div>
+                            <p class="character-card__role">A força</p>
+                            <h3 class="character-card__name">Nala</h3>
+                            <p>Determinada e leal, lembra Simba de suas raízes e da importância de retornar para casa.</p>
+                        </div>
+                    </article>
+
+                    <article class="character-card character-card--mufasa">
+                        <div class="character-card__symbol" aria-hidden="true">M</div>
+                        <div>
+                            <p class="character-card__role">O legado</p>
+                            <h3 class="character-card__name">Mufasa</h3>
+                            <p>Um líder sábio cuja presença continua guiando Simba mesmo nos momentos mais difíceis.</p>
+                        </div>
+                    </article>
+
+                    <article class="character-card character-card--duo">
+                        <div class="character-card__symbol" aria-hidden="true">T&amp;P</div>
+                        <div>
+                            <p class="character-card__role">A amizade</p>
+                            <h3 class="character-card__name">Timão e Pumba</h3>
+                            <p>Uma dupla improvável que mostra como humor, acolhimento e amizade também podem salvar alguém.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="legacy section" id="legado" aria-labelledby="legacy-title">
+            <div class="legacy__container container">
+                <div class="legacy__content">
+                    <p class="eyebrow">Hakuna Matata</p>
+                    <h2 class="section__title" id="legacy-title">Viva o presente. Honre o passado. Construa o futuro.</h2>
+                    <p>
+                        O Rei Leão permanece marcante porque fala sobre escolhas universais: fugir ou enfrentar, esquecer ou aprender, viver sozinho ou aceitar que fazemos parte de um ciclo maior.
+                    </p>
+                    <a class="button button--light" href="#inicio">Voltar ao topo</a>
+                </div>
+                <div class="legacy__emblem" aria-hidden="true">
+                    <span class="legacy__sun"></span>
+                    <span class="legacy__rock">♔</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <div>
+                <strong class="footer__brand">O Rei Leão</strong>
+                <p>Projeto acadêmico de landing page, desenvolvido com HTML, CSS e JavaScript.</p>
+            </div>
+            <p class="footer__note">Imagens disponibilizadas no material de apoio. Uso exclusivamente educacional.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
